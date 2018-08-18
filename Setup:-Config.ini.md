@@ -1,0 +1,1 @@
+Wiki page to assist with initial setup of the config.ini page
